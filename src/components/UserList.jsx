@@ -10,7 +10,7 @@ useEffect(() => {
   async function getUsers() {
     try {
 
-      const response = await fetch('http://localhost:4000/api/users/readAll');
+      const response = await fetch('https://user-management-app1-backend-1.onrender.com/api/users/readAll');
 
       const data = await response.json();
 
