@@ -1,16 +1,139 @@
-# React + Vite
+# User Management Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Frontend application for the User Management System built using React.js and Tailwind CSS.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+# Tech Stack
 
-## React Compiler
+- React.js
+- React Router DOM
+- Tailwind CSS
+- React Hook Form
+- Vite
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+# Folder Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+frontend/
+│
+├── public/
+│
+├── src/
+│   │
+│   ├── assets/
+│   │
+│   ├── components/
+│   │   ├── AddUser.jsx
+│   │   ├── Footer.jsx
+│   │   ├── Header.jsx
+│   │   ├── Home.jsx
+│   │   ├── RootLayout.jsx
+│   │   ├── User.jsx
+│   │   └── UserList.jsx
+│   │
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
+├── .env
+├── package.json
+├── package-lock.json
+└── vite.config.js
+```
+
+---
+
+# Features
+
+- Responsive UI
+- Add user form
+- User list page
+- Navigation using React Router
+- Form validation using React Hook Form
+- Tailwind CSS modern design
+
+---
+
+# Pages
+
+| Page | Description |
+|------|-------------|
+| Home | Landing page |
+| Add User | Add new user |
+| User List | Display all users |
+
+---
+
+# Frontend Working
+
+## Add User
+- User fills the form
+- Frontend sends POST request to backend API
+- User data stored in MongoDB
+
+---
+
+## View Users
+- Frontend fetches users from backend
+- Users displayed as cards
+
+---
+
+# Installation
+
+## Move to frontend folder
+
+```bash
+cd frontend
+```
+
+## Install dependencies
+
+```bash
+npm install
+```
+
+---
+
+# Run Frontend
+
+```bash
+npm run dev
+```
+
+Frontend runs on:
+
+```bash
+http://localhost:5173
+```
+
+---
+
+# Dependencies
+
+```bash
+npm install react-router-dom react-hook-form
+```
+
+---
+
+# Frontend Flow
+
+```text
+User Action
+     ↓
+React Component
+     ↓
+Fetch API Request
+     ↓
+Backend API
+     ↓
+Response Received
+     ↓
+UI Updates
+```
+
